@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GymForge – Datenschutzerklärung / Privacy Policy</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0A0E1A;
+            color: #E0E0E0;
+            line-height: 1.7;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            color: #00D4FF;
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #00D4FF;
+            font-size: 20px;
+            margin-top: 30px;
+            margin-bottom: 10px;
+            border-bottom: 1px solid #1A2035;
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            color: #FFF;
+            font-size: 16px;
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+
+        p,
+        li {
+            font-size: 14px;
+            margin-bottom: 8px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        a {
+            color: #00D4FF;
+        }
+
+        .lang-toggle {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 30px;
+        }
+
+        .lang-btn {
+            padding: 8px 20px;
+            border-radius: 8px;
+            border: 1px solid #1A2035;
+            background: transparent;
+            color: #888;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .lang-btn.active {
+            background: #00D4FF;
+            color: #000;
+            border-color: #00D4FF;
+            font-weight: bold;
+        }
+
+        .section {
+            display: none;
+        }
+
+        .section.active {
+            display: block;
+        }
+
+        .date {
+            color: #888;
+            font-size: 13px;
+            margin-bottom: 30px;
+        }
+
+        .footer {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #1A2035;
+            color: #666;
+            font-size: 12px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="lang-toggle">
+            <button class="lang-btn active" onclick="switchLang('de')">DE Deutsch</button>
+            <button class="lang-btn" onclick="switchLang('en')">EN English</button>
+        </div>
+
+        <!-- GERMAN VERSION -->
+        <div id="de" class="section active">
+            <h1>Datenschutzerklärung – GymForge</h1>
+            <p class="date">Stand: 25. Februar 2026</p>
+
+            <h2>1. Verantwortlicher</h2>
+            <p>Moritz Moll<br>
+                E-Mail: Moritz.see57@gmail.com</p>
+
+            <h2>2. Überblick</h2>
+            <p>GymForge ist eine Fitness-Tracking-App, die deine Trainingsdaten <strong>ausschließlich lokal</strong>
+                auf deinem Gerät speichert. Wir betreiben keine Server und sammeln keine persönlichen Daten in der
+                Cloud.</p>
+
+            <h2>3. Welche Daten werden gespeichert?</h2>
+            <h3>3.1 Lokal auf deinem Gerät</h3>
+            <p>Folgende Daten werden ausschließlich auf deinem Gerät gespeichert (AsyncStorage):</p>
+            <ul>
+                <li>Dein Name (wenn du ihn eingibst)</li>
+                <li>Trainingseinheiten (Übungen, Gewichte, Wiederholungen)</li>
+                <li>Trainingspläne</li>
+                <li>Persönliche Rekorde</li>
+                <li>Körperdaten (Gewicht, Körperfettanteil)</li>
+                <li>App-Einstellungen (Sprache, Timer-Einstellungen)</li>
+            </ul>
+            <p>Diese Daten verlassen <strong>niemals</strong> dein Gerät und werden nicht an uns oder Dritte übertragen.
+            </p>
+
+            <h3>3.2 Werbung (Google AdMob)</h3>
+            <p>GymForge zeigt Werbung über Google AdMob an. Google kann dabei folgende Daten erheben:</p>
+            <ul>
+                <li>Geräte-Identifikatoren (z.B. IDFA)</li>
+                <li>IP-Adresse</li>
+                <li>Ungefährer Standort (basierend auf IP)</li>
+                <li>Interaktionsdaten mit Werbung</li>
+            </ul>
+            <p>Weitere Informationen findest du in der <a href="https://policies.google.com/privacy"
+                    target="_blank">Datenschutzerklärung von Google</a>.</p>
+
+            <h3>3.3 App Tracking Transparency (ATT)</h3>
+            <p>Beim ersten Start fragt die App um deine Erlaubnis, ob personalisierte Werbung angezeigt werden darf
+                (Apple ATT-Framework). Wenn du ablehnst, wird nur nicht-personalisierte Werbung angezeigt. Deine Wahl
+                hat keinen Einfluss auf die Funktionalität der App.</p>
+
+            <h3>3.4 Push-Benachrichtigungen</h3>
+            <p>GymForge kann lokale Benachrichtigungen senden (z.B. wenn der Satz-Timer abgelaufen ist). Diese werden
+                <strong>lokal auf deinem Gerät</strong> erstellt und nicht über einen externen Server versendet. Du
+                kannst Benachrichtigungen jederzeit in den App-Einstellungen oder in den iOS-Systemeinstellungen
+                deaktivieren.</p>
+
+            <h2>4. Datenweitergabe an Dritte</h2>
+            <p>Wir geben keine persönlichen Daten an Dritte weiter. Die einzige Drittanbieter-Integration ist Google
+                AdMob für Werbeanzeigen (siehe Abschnitt 3.2).</p>
+
+            <h2>5. Deine Rechte</h2>
+            <p>Da alle Daten lokal auf deinem Gerät gespeichert werden, hast du die volle Kontrolle:</p>
+            <ul>
+                <li><strong>Daten einsehen</strong>: Alle Daten sind direkt in der App sichtbar</li>
+                <li><strong>Daten löschen</strong>: Deinstalliere die App, und alle Daten werden gelöscht</li>
+                <li><strong>Tracking ablehnen</strong>: Über den ATT-Dialog beim ersten Start</li>
+            </ul>
+
+            <h2>6. Änderungen</h2>
+            <p>Diese Datenschutzerklärung kann bei App-Updates angepasst werden. Die aktuelle Version ist immer über
+                diese Seite abrufbar.</p>
+
+            <h2>7. Kontakt</h2>
+            <p>Bei Fragen zum Datenschutz erreichst du uns unter:<br>
+                <a href="mailto:Moritz.see57@gmail.com">Moritz.see57@gmail.com</a>
+            </p>
+        </div>
+
+        <!-- ENGLISH VERSION -->
+        <div id="en" class="section">
+            <h1>Privacy Policy – GymForge</h1>
+            <p class="date">Last updated: February 25, 2026</p>
+
+            <h2>1. Data Controller</h2>
+            <p>Moritz Moll<br>
+                Email: Moritz.see57@gmail.com</p>
+
+            <h2>2. Overview</h2>
+            <p>GymForge is a fitness tracking app that stores your workout data <strong>exclusively on your
+                    device</strong>. We do not operate any servers and do not collect personal data in the cloud.</p>
+
+            <h2>3. What Data Is Stored?</h2>
+            <h3>3.1 Locally on Your Device</h3>
+            <p>The following data is stored exclusively on your device (AsyncStorage):</p>
+            <ul>
+                <li>Your name (if you choose to enter it)</li>
+                <li>Workout sessions (exercises, weights, repetitions)</li>
+                <li>Training plans</li>
+                <li>Personal records</li>
+                <li>Body stats (weight, body fat percentage)</li>
+                <li>App settings (language, timer preferences)</li>
+            </ul>
+            <p>This data <strong>never leaves</strong> your device and is not transmitted to us or any third parties.
+            </p>
+
+            <h3>3.2 Advertising (Google AdMob)</h3>
+            <p>GymForge displays advertisements through Google AdMob. Google may collect the following data:</p>
+            <ul>
+                <li>Device identifiers (e.g., IDFA)</li>
+                <li>IP address</li>
+                <li>Approximate location (based on IP)</li>
+                <li>Ad interaction data</li>
+            </ul>
+            <p>For more information, see <a href="https://policies.google.com/privacy" target="_blank">Google's Privacy
+                    Policy</a>.</p>
+
+            <h3>3.3 App Tracking Transparency (ATT)</h3>
+            <p>On first launch, the app asks for your permission to display personalized ads (Apple ATT framework). If
+                you decline, only non-personalized ads are shown. Your choice does not affect app functionality.</p>
+
+            <h3>3.4 Push Notifications</h3>
+            <p>GymForge may send local notifications (e.g., when your rest timer expires). These are created
+                <strong>locally on your device</strong> and are not sent through any external server. You can disable
+                notifications at any time in the app settings or iOS system settings.</p>
+
+            <h2>4. Data Sharing</h2>
+            <p>We do not share any personal data with third parties. The only third-party integration is Google AdMob
+                for advertisements (see section 3.2).</p>
+
+            <h2>5. Your Rights</h2>
+            <p>Since all data is stored locally on your device, you have full control:</p>
+            <ul>
+                <li><strong>View data</strong>: All data is visible directly in the app</li>
+                <li><strong>Delete data</strong>: Uninstall the app to delete all data</li>
+                <li><strong>Opt out of tracking</strong>: Through the ATT dialog on first launch</li>
+            </ul>
+
+            <h2>6. Changes</h2>
+            <p>This privacy policy may be updated with app releases. The current version is always available on this
+                page.</p>
+
+            <h2>7. Contact</h2>
+            <p>For privacy-related questions, contact us at:<br>
+                <a href="mailto:Moritz.see57@gmail.com">Moritz.see57@gmail.com</a>
+            </p>
+        </div>
+
+        <div class="footer">
+            &copy; 2026 GymForge. Alle Rechte vorbehalten / All rights reserved.
+        </div>
+    </div>
+
+    <script>
+        function switchLang(lang) {
+            document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+            document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+            document.getElementById(lang).classList.add('active');
+            event.target.classList.add('active');
+        }
+    </script>
+</body>
+
+</html>
